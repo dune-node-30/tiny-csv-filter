@@ -1,0 +1,13 @@
+# dune-node-30 local ignores (4f8faf)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.coverage
+.ruff_cache/
+coverage.xml
+*.log
